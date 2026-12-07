@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "BridgeIt",
+    "slug": "bridgeit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0E14",
+    "ios": { "bundleIdentifier": "edu.pup.ccis.bridgeit", "supportsTablet": true },
+    "android": { "package": "edu.pup.ccis.bridgeit" },
+    "web": { "bundler": "metro" }
+  }
+}
